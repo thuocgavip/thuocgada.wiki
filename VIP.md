@@ -1,0 +1,1 @@
+Thuốc Gà Đá Cựa Sắt VIP Tăng Bo, Tăng Cựa, Không Chạy, Không Hại Gà, Công Cực Mạnh
