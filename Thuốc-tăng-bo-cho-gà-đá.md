@@ -12,4 +12,5 @@ Hiện nay trên thị trường có hàng loạt sản phẩm thuốc kích th�
 
 thuốc tăng lực cho gà
 Để đặt mua thuốc gà chọi anh em khách hàng chỉ việc truy cập vào trang web: thuocgavip.com chọn sản phẩm cần mua và gọi ngay cho shop qua số hotline: 085.241.1277 sẽ nhận ngay sự tư vấn và tiến hành đặt mua hàng online nhanh chóng đơn giản thuận tiện nhất. Mọi thắc mắc đóng góp ý kiến khách hàng sẽ xin hãy để lại lời nhắn để chúng tôi kịp thời trả lời, xin chân thành cám ơn!
+
 Xem nguồn tại: [https://thuocgavip.com/thuoc-tang-bo-cho-ga-da](https://thuocgavip.com/thuoc-tang-bo-cho-ga-da)
